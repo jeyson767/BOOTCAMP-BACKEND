@@ -57,3 +57,8 @@ ehthumbs.db
 *.sublime-project
 *.sublime-workspace
 
+
+.env
+venv/
+.venv/
+__pycache__/

@@ -1,0 +1,9 @@
+# Acá se importan todos los schemas de Pydantic.
+# Cada vez que crees un schema nuevo, importalo acá.
+from .user import UserCreate, UserResponse
+from .categories_schemas import CategorySchema
+from .roles_schema import RoleSchema
+from .customers_schemas import CustomerSchema
+from .products_schemas import ProductSchema
+from .sales_schemas import SaleSchema
+from .user_schemas import UserRegisterSchema, UserLoginSchema
